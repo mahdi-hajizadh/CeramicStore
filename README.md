@@ -4,6 +4,14 @@ Full-stack e-commerce storefront for a ceramic and tile shop.
 
 Persian RTL customer experience, with owner/admin panels for catalog, orders, CMS content, and staff permissions.
 
+## Screenshots
+
+### Storefront Hero
+![CeramicStore Persian RTL Storefront Hero](docs/screenshots/storefront.png)
+
+### Product Catalog & Filtering
+![CeramicStore Product Catalog](docs/screenshots/catalog.png)
+
 ## Stack
 
 | Layer | Technology |
@@ -107,4 +115,4 @@ Set `VITE_API_URL` in `.env` if the API is not at `http://localhost:5158`.
 
 ## License
 
-Private project unless otherwise stated by the repository owner.
+This project is licensed under the [MIT License](LICENSE).
